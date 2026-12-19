@@ -1,0 +1,282 @@
+/**
+ * Malvyn Sheet Music Storefront — storefront styles.
+ * The accent colour arrives as the --mssm-accent custom property,
+ * set inline from the plugin's design settings.
+ */
+
+.mssm-storefront {
+	--mssm-accent: #3858e9;
+	--mssm-border: #dcdcde;
+	--mssm-text: #1d2327;
+	--mssm-muted: #646970;
+	font-family: Arial, "Helvetica Neue", Helvetica, sans-serif;
+	color: var(--mssm-text);
+	border: 1px solid var(--mssm-border);
+	border-radius: 8px;
+	padding: 20px;
+	margin: 1em 0;
+	background: #fff;
+	box-sizing: border-box;
+}
+
+.mssm-storefront *,
+.mssm-storefront *::before,
+.mssm-storefront *::after {
+	box-sizing: inherit;
+}
+
+/* Headings inside the card take the card's ink, never the theme's
+   heading colour (dark themes wash them out on the white card). */
+.mssm-storefront h2,
+.mssm-storefront h3,
+.mssm-storefront h4 {
+	color: var(--mssm-text);
+}
+
+.mssm-columns {
+	display: flex;
+	gap: 24px;
+	align-items: flex-start;
+}
+
+/* Left menu column: the controls that shape the purchase. */
+.mssm-controls {
+	flex: 0 0 220px;
+	border-right: 1px solid var(--mssm-border);
+	padding-right: 20px;
+}
+
+.mssm-control {
+	margin-bottom: 16px;
+}
+
+.mssm-control label,
+.mssm-control .mssm-control-label {
+	display: block;
+	font-weight: 600;
+	font-size: 13px;
+	margin-bottom: 6px;
+}
+
+.mssm-controls select,
+.mssm-main input[type="file"] {
+	width: 100%;
+	padding: 8px 10px;
+	border: 1px solid var(--mssm-border);
+	border-radius: 4px;
+	font: inherit;
+	font-size: 14px;
+	background: #fff;
+	color: var(--mssm-text);
+}
+
+.mssm-main textarea {
+	width: 100%;
+	padding: 8px 10px;
+	border: 1px solid var(--mssm-border);
+	border-radius: 4px;
+	font: inherit;
+	font-size: 14px;
+	background: #fff;
+	color: var(--mssm-text);
+}
+
+.mssm-tier-group {
+	display: flex;
+	flex-direction: column;
+	gap: 6px;
+}
+
+.mssm-tier {
+	display: flex;
+	align-items: center;
+	gap: 8px;
+	font-weight: 400;
+	font-size: 14px;
+	cursor: pointer;
+	margin-bottom: 0;
+}
+
+.mssm-unavailable {
+	color: var(--mssm-muted);
+	font-size: 12px;
+}
+
+.mssm-price {
+	font-size: 15px;
+	font-weight: 600;
+	margin: 4px 0 0;
+	min-height: 1.2em;
+}
+
+.mssm-main {
+	flex: 1 1 auto;
+	min-width: 0;
+}
+
+.mssm-prompt-label {
+	display: block;
+	font-weight: 600;
+	font-size: 14px;
+	margin: 0 0 6px;
+}
+
+.mssm-form-lipsync .mssm-prompt-label {
+	margin-top: 12px;
+}
+
+.mssm-form-lipsync .mssm-prompt-label:first-child {
+	margin-top: 0;
+}
+
+.mssm-prompt {
+	resize: vertical;
+	min-height: 96px;
+}
+
+.mssm-submit {
+	margin-top: 12px;
+	background: var(--mssm-accent);
+	color: #fff;
+	border: 0;
+	border-radius: 4px;
+	padding: 10px 22px;
+	font: inherit;
+	font-weight: 600;
+	font-size: 15px;
+	cursor: pointer;
+}
+
+.mssm-submit:hover,
+.mssm-submit:focus {
+	filter: brightness(1.08);
+}
+
+.mssm-submit:disabled {
+	opacity: 0.6;
+	cursor: wait;
+}
+
+.mssm-form-note {
+	font-size: 13px;
+	color: var(--mssm-muted);
+	margin: 10px 0 0;
+}
+
+.mssm-consent {
+	margin-top: 12px;
+}
+
+.mssm-consent-label {
+	display: flex;
+	gap: 8px;
+	align-items: flex-start;
+	margin-top: 8px;
+	font-size: 14px;
+	cursor: pointer;
+}
+
+.mssm-consent-label input {
+	margin-top: 3px;
+	flex: none;
+}
+
+.mssm-message {
+	margin-top: 12px;
+	font-size: 14px;
+	min-height: 1.2em;
+}
+
+.mssm-message.mssm-message-error {
+	color: #b32d2e;
+}
+
+.mssm-message.mssm-message-success {
+	color: #008a20;
+}
+
+/* Paused / closed state. */
+.mssm-closed {
+	font-size: 15px;
+}
+
+/* Tracking panel. */
+.mssm-tracking {
+	border: 1px solid var(--mssm-border);
+	border-left: 4px solid var(--mssm-accent);
+	border-radius: 6px;
+	padding: 14px 16px;
+	margin-bottom: 20px;
+	background: #f8f9ff;
+}
+
+.mssm-tracking-heading {
+	font-size: 16px;
+	margin: 0 0 8px;
+}
+
+.mssm-tracking-status {
+	margin: 0 0 6px;
+}
+
+.mssm-tracking-note {
+	font-size: 13px;
+	color: var(--mssm-muted);
+	margin: 6px 0 0;
+}
+
+.mssm-tracking-video {
+	display: block;
+	width: 100%;
+	max-width: 640px;
+	margin-top: 10px;
+	border-radius: 4px;
+	background: #000;
+}
+
+.mssm-download {
+	font-weight: 600;
+}
+
+/* Compact layout. */
+.mssm-layout-compact .mssm-controls {
+	flex-basis: 180px;
+}
+
+.mssm-layout-compact {
+	padding: 14px;
+}
+
+.mssm-layout-compact .mssm-prompt {
+	min-height: 64px;
+}
+
+@media (max-width: 640px) {
+	.mssm-columns {
+		flex-direction: column;
+	}
+
+	.mssm-controls {
+		flex: none;
+		width: 100%;
+		border-right: 0;
+		border-bottom: 1px solid var(--mssm-border);
+		padding-right: 0;
+		padding-bottom: 16px;
+	}
+}
+
+/* Sheet-music storefront additions: guide column, song form
+   fields, tracking file list, samples area. */
+.mssm-guide { flex: 0 0 260px; }
+.mssm-guide h3 { margin-top: 0; color: var(--mssm-text); }
+.mssm-guide-list { margin: 0 0 1em 1.2em; }
+.mssm-field-label { display: block; font-weight: 600; margin: 1em 0 0.35em; }
+.mssm-storefront input[type="text"],
+.mssm-storefront textarea { width: 100%; box-sizing: border-box; padding: 8px; border: 1px solid var(--mssm-border); border-radius: 4px; font: inherit; }
+.mssm-tracking-files { list-style: none; margin: 0.75em 0; padding: 0; }
+.mssm-tracking-files li { margin: 0.35em 0; }
+.mssm-samples { border-top: 1px solid var(--mssm-border); margin-top: 20px; padding-top: 16px; }
+.mssm-samples h3 { margin-top: 0; color: var(--mssm-text); }
+.mssm-sample-list { margin: 0 0 0 1.2em; }
+@media (max-width: 720px) { .mssm-guide { flex-basis: auto; } }

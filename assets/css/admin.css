@@ -1,0 +1,135 @@
+/**
+ * Malvyn Sheet Music Storefront — admin styles.
+ */
+
+.mssm-settings .mssm-balance-panel,
+.mssm-setup .mssm-status-panel {
+	background: #fff;
+	border: 1px solid #dcdcde;
+	border-left: 4px solid #3858e9;
+	padding: 12px 16px;
+	margin: 16px 0 8px;
+	max-width: 860px;
+}
+
+.mssm-setup .mssm-status-panel.mssm-open {
+	border-left-color: #008a20;
+}
+
+.mssm-setup .mssm-status-panel.mssm-paused {
+	border-left-color: #d63638;
+}
+
+.mssm-settings .mssm-balance-panel p,
+.mssm-setup .mssm-status-panel p {
+	margin: 6px 0;
+}
+
+.mssm-settings .mssm-rates,
+.mssm-setup .mssm-intro {
+	color: #646970;
+	max-width: 860px;
+}
+
+.mssm-settings #mssm-test-result,
+.mssm-settings #mssm-stripe-test-result {
+	margin-left: 10px;
+	font-weight: 600;
+}
+
+.mssm-settings .mssm-test-ok,
+.mssm-setup .mssm-test-ok {
+	color: #008a20;
+}
+
+.mssm-settings .mssm-test-error,
+.mssm-setup .mssm-test-error {
+	color: #b32d2e;
+}
+
+.mssm-settings .mssm-radio {
+	display: inline-block;
+	margin-bottom: 2px;
+}
+
+.mssm-settings .mssm-key-label {
+	display: inline-block;
+	margin-bottom: 8px;
+	font-weight: 600;
+}
+
+.mssm-settings .mssm-privacy-note {
+	max-width: 860px;
+	color: #646970;
+	margin-top: 20px;
+}
+
+.mssm-settings .mssm-note,
+.mssm-setup .mssm-note {
+	background: #fcf9e8;
+	border: 1px solid #dba617;
+	border-radius: 4px;
+	padding: 8px 12px;
+	max-width: 860px;
+}
+
+/* Pricing / margin table. */
+.mssm-margin-table {
+	max-width: 860px;
+	margin: 12px 0 20px;
+}
+
+.mssm-margin-table tr.mssm-below-cost td {
+	background: #fcf0f1;
+}
+
+.mssm-below-cost-note {
+	color: #b32d2e;
+}
+
+/* Setup checklist. */
+.mssm-checklist {
+	list-style: none;
+	margin: 20px 0;
+	padding: 0;
+	max-width: 860px;
+	counter-reset: mssm-step;
+}
+
+.mssm-checklist > li {
+	background: #fff;
+	border: 1px solid #dcdcde;
+	border-left: 4px solid #dcdcde;
+	padding: 14px 18px;
+	margin-bottom: 12px;
+}
+
+.mssm-checklist > li.done {
+	border-left-color: #008a20;
+}
+
+.mssm-checklist > li.locked {
+	background: #f6f7f7;
+}
+
+.mssm-checklist > li.locked h2 {
+	color: #50575e;
+}
+
+.mssm-checklist > li h2 {
+	margin: 0 0 6px;
+	font-size: 15px;
+}
+
+.mssm-checklist > li p {
+	margin: 6px 0;
+}
+
+/* Sales list. */
+.mssm-sales-page .mssm-job-error {
+	color: #b32d2e;
+}
+
+.mssm-sales-page .mssm-refund-due {
+	color: #b32d2e;
+}
